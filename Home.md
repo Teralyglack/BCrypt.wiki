@@ -1,5 +1,5 @@
 # Модуль 1. Контекст
-# [Что такое BCrypt.Net-Next](https://github.com/Teralyglack/BCrypt/wiki/123)
+# [Что такое BCrypt.Net-Next](https://github.com/Teralyglack/BCrypt/wiki/BCrypt.Net%E2%80%90Next)
 # [Установка и сборка](./wiki/02-Установка-и-сборка.md)
 # Модуль 2. Основные возможности
 # [Хэш-функции](./wiki/03-Хэш-функции.md)
